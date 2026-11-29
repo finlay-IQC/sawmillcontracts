@@ -541,3 +541,23 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
 /* Logos with dark artwork need a light backing on dark sections */
 .badges__logos .on-light, .award-strip .on-light { background: var(--white); padding: 8px 12px; border-radius: 3px; box-sizing: content-box; }
+
+/* ==========================================================================
+   REVIEWS — real Google reviews overlaid on project photos
+   ========================================================================== */
+.reviews { margin-top: 2px; }
+.reviews__head { padding-top: 56px; padding-bottom: 28px; }
+.reviews__rating { font-family: var(--font-head); font-weight: 400; font-size: 30px; color: var(--white); }
+.reviews__rating .stars { color: var(--accent); letter-spacing: 0.06em; margin-right: 6px; }
+.reviews__head p { margin-top: 6px; color: #c9c5bc; }
+@media (min-width: 900px) { .reviews__rating { font-size: 40px; } }
+.reviews__pair { display: grid; gap: 2px; margin-top: 2px; }
+@media (min-width: 800px) { .reviews__pair { grid-template-columns: 1fr 1fr; } }
+.quote-tile { position: relative; min-height: 380px; display: flex; align-items: flex-end; }
+.quote-tile .ph { position: absolute; inset: 0; }
+.quote-tile::after { content: ""; position: absolute; inset: 0; background: rgba(12,12,11,0.7); }
+.quote-tile blockquote { position: relative; z-index: 2; margin: 0; padding: 40px var(--gutter); }
+@media (min-width: 900px) { .quote-tile blockquote { padding: 48px 48px; } }
+.quote-tile p { color: var(--white); font-size: 19px; line-height: 1.55; }
+.quote-tile cite { display: block; margin-top: 14px; font-style: normal; color: var(--accent); font-size: 15px; font-weight: 700; }
+.quote-band cite { color: var(--accent); font-weight: 700; }

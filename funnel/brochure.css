@@ -183,6 +183,29 @@ a { color: inherit; }
 }
 
 /* ==========================================================================
+   REVIEWS
+   ========================================================================== */
+.stars { color: var(--accent); letter-spacing: 0.06em; }
+.reviews-page { display: grid; }
+.reviews-page__feature { min-height: 420px; display: flex; align-items: flex-end; }
+.reviews-page__feature::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(10,16,19,0.9) 15%, rgba(10,16,19,0.35)); }
+.reviews-page__feature blockquote { position: relative; z-index: 2; margin: 0; padding: 40px var(--gutter); }
+.reviews-page__feature p { font-family: var(--font-head); font-size: 24px; line-height: 1.3; margin-top: 10px; }
+.reviews-page cite { display: block; margin-top: 12px; font-style: normal; font-weight: 700; color: var(--accent); font-size: 15px; }
+.reviews-page__side { padding: 44px var(--gutter) 64px; }
+.reviews-page__side blockquote { margin: 24px 0 0; padding-top: 20px; border-top: 1px solid var(--line-dark); }
+.reviews-page__side blockquote p { font-size: 17px; color: #e4e7e8; }
+.reviews-page__src { margin-top: 24px; font-size: 13px; color: #8f9a9f; }
+@media (min-width: 900px) {
+  .reviews-page { grid-template-columns: 1.15fr 1fr; height: 100%; }
+  .reviews-page__feature { min-height: 0; }
+  .reviews-page__feature blockquote { padding: 48px var(--gutter); }
+  .reviews-page__feature p { font-size: 32px; }
+  .reviews-page__side { padding: 48px var(--gutter); display: flex; flex-direction: column; justify-content: center; }
+  .reviews-page__side .h2 { font-size: 42px; }
+}
+
+/* ==========================================================================
    PROCESS
    ========================================================================== */
 .steps { margin-top: 28px; border-top: 2px solid var(--ink); }

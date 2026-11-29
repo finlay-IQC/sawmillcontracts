@@ -22,6 +22,7 @@ Confirmed and already filled in:
 - Areas: Edinburgh, the Lothians, the Borders and Fife
 - Awards / memberships: as on the landing page (SHIA 2026 Winner, SHIA 2024 Winner, SHIA 2026 & 2025 Highly Recommended, FMB, Scotland Trusted Traders, Association of Master Tradesmen, SafeContractor)
 - 30 years building, 100+ projects, projects from £200,000 (most around £400,000)
+- 5.0 rating on Google + real Google review excerpts (Martin T., from Sawmill's Google Business Profile via the Trustindex widget on their website)
 
 Merge field used: `{{contact.first_name}}` — set a fallback of **"there"** in GHL so a blank name reads "Hi there,".
 
@@ -179,7 +180,11 @@ So rather than tell you, here's what other people have said about our work:
 
 We're also members of the Federation of Master Builders, Scotland Trusted Traders and the Association of Master Tradesmen, and SafeContractor approved.
 
-Behind that: 30 years of building and more than 100 completed projects.
+Behind that: 30 years of building, more than 100 completed projects, and a 5.0 rating on Google.
+
+One homeowner, Martin, put it like this after his renovation:
+
+"They kept me informed at every stage... They managed to complete the project on time and with no major surprises to the budget."
 
 You can see some of those homes in our brochure:
 https://enquire.sawmillcontracts.co.uk/brochure.html
