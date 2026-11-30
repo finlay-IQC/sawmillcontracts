@@ -1,0 +1,68 @@
+<html><body style="font-family:Arial,sans-serif;font-size:11pt;">
+<h1>Sawmill Contracts – Quote Review Email Sequence</h1>
+<p>In-person quote review at the homeowner's property, with Michael (Director). Highlighted text needs confirming with Sawmill before going live. Delete any highlighted line that isn't true for Sawmill.</p>
+<p><b>Merge fields:</b> {{contact.first_name}}, {{appointment.start_time}}, {{appointment.meeting_location}} (set this to the property address). <b>Stop the sequence</b> if the review is cancelled, rescheduled or marked no-show.</p>
+
+<hr>
+<h2>Email 1 – Quote review booked</h2>
+<p><b>Send:</b> Immediately on booking<br><b>Subject:</b> Your quote review is booked<br><b>Preview text:</b> We'll come to you. Here are the details.</p>
+<p>Hi {{contact.first_name}},</p>
+<p>Thanks for booking your quote review. We'll come to you, so there's nothing to travel for.</p>
+<p><b>When:</b> {{appointment.start_time}}<br><b>Where:</b> {{appointment.meeting_location}}</p>
+<p>If that address isn't right, or you'd rather meet at a different property, just reply to this email and we'll update it.</p>
+<p>On the day, we'll go through your quote line by line, look at the space together and answer any questions you have. <span style="background-color:#fff2a8;">It usually takes about [45–60 minutes].</span></p>
+<p>Speak soon,</p>
+<p><b>Michael<br>Director, Sawmill Contracts</b><br>0131 370 2949</p>
+
+<hr>
+<h2>Email 2 – Why the cheapest quote can cost more</h2>
+<p><b>Send:</b> 1 day after booking (only if the review is 3+ days away)<br><b>Subject:</b> Why the cheaper quote often costs more<br><b>Preview text:</b> Three things to check in any building quote.</p>
+<p>Hi {{contact.first_name}},</p>
+<p>Before we go through yours, here's something most people are never told: two quotes can look thousands of pounds apart, and the cheaper one ends up costing more.</p>
+<p>It usually comes down to three things:</p>
+<ol>
+<li><b>Provisional sums.</b> These are placeholders for items that haven't been properly priced yet. A low quote full of them can grow fast.</li>
+<li><b>Exclusions.</b> Skips, making good, decoration and building warrant fees are often quietly left out.</li>
+<li><b>Vague descriptions.</b> "Supply and fit kitchen" could mean anything. A good quote tells you exactly what you're getting.</li>
+</ol>
+<p>When we meet, we'll show you exactly where everything sits in yours, so there are no surprises later.</p>
+<p>Speak soon,</p>
+<p><b>Michael<br>Director, Sawmill Contracts</b></p>
+
+<hr>
+<h2>Email 3 – What happens after the quote</h2>
+<p><b>Send:</b> 2 days after booking (only if the review is 2+ days away)<br><b>Subject:</b> What happens after your quote<br><b>Preview text:</b> The short version, start to finish.</p>
+<p>Hi {{contact.first_name}},</p>
+<p>A quick one ahead of your review. People often ask what happens after the quote, so here's the short version:</p>
+<p><b>Quote review → agree the scope → design and approvals → confirm your start date → work begins</b></p>
+<p>If you don't have an architect or engineer yet, we're happy to put you in touch with reputable ones for the design and approvals stage.</p>
+<p>We take on fewer projects on purpose, so you'll always know where things stand. <span style="background-color:#fff2a8;">I personally oversee every job we run, and you can contact me throughout.</span></p>
+<p>Here's how one homeowner described their renovation with us, in their Google review:</p>
+<p><i>"The communication throughout the project was excellent. They kept me informed at every stage... They managed to complete the project on time and with no major surprises to the budget."</i><br>– Martin T.</p>
+<p>Looking forward to it,</p>
+<p><b>Michael<br>Director, Sawmill Contracts</b></p>
+
+<hr>
+<h2>Email 4 – A few things before we arrive</h2>
+<p><b>Send:</b> 2 days before the review<br><b>Subject:</b> A few things before we see you<br><b>Preview text:</b> Who should be there, access, and your questions.</p>
+<p>Hi {{contact.first_name}},</p>
+<p>We're looking forward to seeing you at the property on {{appointment.start_time}}. A few quick things:</p>
+<ul>
+<li><b>Who should be there:</b> anyone involved in the decision. It saves going over everything twice.</li>
+<li><b>Parking and access:</b> if there's anything we should know, like permit parking, gate codes or side access, just reply and let us know.</li>
+<li><b>Your questions:</b> jot down anything on your mind, however small. No question is a silly one.</li>
+<li><b>Drawings or plans:</b> have them to hand if you've got them.</li>
+</ul>
+<p>See you soon,</p>
+<p><b>Michael<br>Director, Sawmill Contracts</b></p>
+
+<hr>
+<h2>Email 5 – Reminder: tomorrow</h2>
+<p><b>Send:</b> 24 hours before the review<br><b>Subject:</b> See you tomorrow<br><b>Preview text:</b> Your quote review details.</p>
+<p>Hi {{contact.first_name}},</p>
+<p>Quick reminder that we'll be with you tomorrow:</p>
+<p><b>When:</b> {{appointment.start_time}}<br><b>Where:</b> {{appointment.meeting_location}}</p>
+<p>If anything has changed, reply to this email or call us on 0131 370 2949 and we'll rearrange.</p>
+<p>Otherwise, we'll see you at the property.</p>
+<p><b>Michael<br>Director, Sawmill Contracts</b></p>
+</body></html>
