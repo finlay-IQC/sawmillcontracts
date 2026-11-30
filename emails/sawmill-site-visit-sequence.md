@@ -10,8 +10,6 @@
 
 | Placeholder | What it is | Notes |
 |---|---|---|
-| `[VISIT LEAD]` | The person who does the site visit | Who is it? (A Google review mentions "Michael and his team" — if Michael does the visits, use his name.) |
-| `[VISIT LEAD ROLE]` | Their role, e.g. "Director" or "Contracts Manager" | Used once, in Email 3 |
 | `[QUOTE TURNAROUND]` | How long after the visit the quote arrives, e.g. "within 10 working days" | Easy Plans says 7 days — **don't copy that unless Sawmill confirms** |
 
 **Optional lines — only keep if Sawmill confirms (marked `OPTIONAL` in the copy):**
@@ -66,7 +64,7 @@ None of this is a sales pitch. It's just what separates the projects people are 
 
 See you on {{appointment.only_start_date}},
 
-[VISIT LEAD]
+Michael
 Sawmill Contracts
 0131 370 2949
 
@@ -96,7 +94,7 @@ If a quote is a single number on a page with no breakdown, it isn't really a quo
 Any questions before {{appointment.only_start_date}}? Just reply to this email.
 
 Kind regards,
-[VISIT LEAD]
+Michael
 Sawmill Contracts
 
 ---
@@ -119,7 +117,7 @@ At Sawmill, we take on fewer projects on purpose. That way every job gets proper
 `OPTIONAL — keep only if Sawmill confirms it uses its own in-house team:`
 Our own team carries out the work, from the project lead to the trades on site.
 
-You'll meet [VISIT LEAD], our [VISIT LEAD ROLE], at your visit, and you can ask exactly how your project would be run.
+You'll meet Michael, our director, at your visit, and you can ask exactly how your project would be run.
 
 Ask us this on {{appointment.only_start_date}}. Ask any other builder you're speaking to as well. The ones with a clear answer have thought about it. The ones who go quiet haven't.
 
@@ -139,7 +137,7 @@ Hi {{contact.first_name}},
 
 Here's a quick walk through the whole journey, so you can see the full road before we've even met.
 
-**Your site visit, {{appointment.only_start_date}}.** [VISIT LEAD] looks at the space, takes measurements and talks through what you want to achieve.
+**Your site visit, {{appointment.only_start_date}}.** Michael looks at the space, takes measurements and talks through what you want to achieve.
 
 **Your quote.** You'll receive it [QUOTE TURNAROUND], along with an honest timeline. We can go through it with you so nothing is unclear.
 
@@ -174,7 +172,7 @@ Hi {{contact.first_name}},
 Quick one. Your site visit is tomorrow at {{appointment.only_start_time}}.
 
 `OPTIONAL — keep only if confirmed:`
-[VISIT LEAD] will call you 30 minutes before arriving, so you know they're on the way.
+Michael will call you 30 minutes before arriving, so he can let you know he's on the way.
 
 One small favour: if you have any existing plans, photos of the space or notes on what you'd like to achieve, have them to hand tomorrow. It makes the visit far more useful. Nothing formal needed.
 
@@ -194,10 +192,10 @@ The Sawmill Contracts team
 
 Hi {{contact.first_name}},
 
-[VISIT LEAD] is all set for your visit today at {{appointment.only_start_time}}.
+Michael is all set for your visit today at {{appointment.only_start_time}}.
 
 `OPTIONAL — keep only if confirmed:`
-You'll get a call when they're 30 minutes away.
+You'll get a call when he's 30 minutes away.
 
 If you've written any questions down, bring them out. That's what the visit is for.
 
@@ -212,7 +210,7 @@ Sawmill Contracts
 | Easy Plans | Sawmill version | Reason |
 |---|---|---|
 | 15 years, London & Essex | 30 years, Edinburgh, the Lothians, the Borders and Fife | Sawmill's confirmed facts and coverage |
-| Dave Bance (surveyor) | `[VISIT LEAD]` / `[VISIT LEAD ROLE]` | Sawmill's visit lead not confirmed yet |
+| Dave Bance (surveyor) | Michael, Director | Confirmed by Finlay |
 | "Design, approvals, prep, build, finish" | "Design, planning and building warrant, preparation, build, finishing" | Scottish term for building approvals |
 | Quote includes itemised labour/materials, programme, variations | Framed as "what any good quote should include", plus an optional line if Sawmill confirms | Don't promise quote format without confirmation |
 | In-house team from PMs to carpenters | Fewer projects on purpose (confirmed), plus an optional in-house line | In-house team not confirmed |
