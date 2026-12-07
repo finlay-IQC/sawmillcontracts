@@ -1,6 +1,7 @@
 {
   "rewrites": [
     { "source": "/", "destination": "/funnel/landing.html" },
+    { "source": "/:page(thank-you|brochure|privacy|terms|landing)", "destination": "/funnel/:page.html" },
     { "source": "/:path((?!funnel/).*)", "destination": "/funnel/:path" }
   ]
 }
