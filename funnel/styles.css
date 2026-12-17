@@ -292,6 +292,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   }
 }
 .mech__panel .kicker { color: var(--accent-text); }
+.proof .kicker { color: var(--accent-text); }
 .mech__panel h2 { font-size: 28px; font-weight: 400; color: var(--white); max-width: 560px; }
 @media (min-width: 900px) { .mech__panel h2 { font-size: 40px; } }
 .mech__points { margin-top: 32px; display: grid; gap: 24px; }
