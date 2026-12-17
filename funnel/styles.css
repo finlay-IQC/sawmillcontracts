@@ -648,3 +648,15 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .review-row__head { grid-column: 1 / -1; font-size: 34px; }
   .review-row__quote p { font-size: 19px; }
 }
+
+/* v3 Section 10: Awards & memberships (own band under the gallery) */
+.awards-v3 { padding-top: 0; border-top: 1px solid rgba(255,255,255,.08); }
+.awards-v3 .badges { padding-top: var(--section-pad); }
+.awards-v3 .section-head { margin-bottom: 32px; }
+.awards-v3__members { margin: 28px 0 0; color: var(--paper); font-size: 16px; line-height: 1.6; }
+.awards-v3__members span { color: var(--accent-text); font-weight: 700; margin-right: 6px; }
+@media (max-width: 799px) {
+  .awards-v3 .badges__logos { gap: 14px 18px; }
+  .awards-v3 .badges__logos img { height: 60px; }
+  .awards-v3 .badges__logos .wide { height: 38px; }
+}
