@@ -561,3 +561,36 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .quote-tile p { color: var(--white); font-size: 19px; line-height: 1.55; }
 .quote-tile cite { display: block; margin-top: 14px; font-style: normal; color: var(--accent); font-size: 15px; font-weight: 700; }
 .quote-band cite { color: var(--accent); font-weight: 700; }
+
+/* ==========================================================================
+   COMPACT HERO (v3) — form starts on the first phone screen
+   ========================================================================== */
+.hero--compact { min-height: 0; }
+.hero--compact .hero__brand { padding-top: 12px; padding-bottom: 12px; }
+.hero--compact .hero__brand img { height: 48px; }
+.hero--compact .hero__inner { padding: 70px var(--gutter) 22px; }
+.hero--compact .hero__eyebrow { font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 10px; }
+.hero--compact h1 { font-size: 27px; }
+.hero--compact .hero__sub { margin: 10px auto 14px; font-size: 16px; }
+.trust--strip { margin: 0 auto 12px; gap: 4px 14px; font-size: 13px; font-weight: 700; }
+.hero__review { max-width: 560px; margin: 0 auto 14px; font-size: 14px; font-style: italic; color: #efe9df; line-height: 1.45; }
+.hero__review .stars { font-style: normal; color: var(--accent); letter-spacing: 1px; margin-right: 4px; }
+.hero__review .who { display: block; font-style: normal; font-size: 12px; opacity: 0.8; margin-top: 2px; }
+.hero--compact .friction { margin-top: 10px; }
+/* Pull the form up under the compact hero on phones */
+@media (max-width: 899px) {
+  .hero--compact + main .form-section { padding-top: 22px; }
+  .hero--compact + main .form-layout { gap: 14px; }
+  .hero--compact + main .form-copy h2 { font-size: 22px; }
+  .hero--compact + main .form-copy > p { margin-top: 4px; }
+  .hero--compact + main .form-copy .kicker { margin-bottom: 8px; }
+}
+@media (min-width: 900px) {
+  .hero--compact { min-height: 86vh; }
+  .hero--compact .hero__brand img { height: 72px; }
+  .hero--compact .hero__inner { padding: 120px var(--gutter) 56px; }
+  .hero--compact h1 { font-size: 52px; }
+  .hero--compact .hero__sub { font-size: 18px; margin: 16px auto 22px; }
+  .trust--strip { font-size: 15px; margin-bottom: 18px; }
+  .hero__review { font-size: 16px; margin-bottom: 26px; }
+}
