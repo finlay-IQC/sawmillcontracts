@@ -48,7 +48,7 @@
   <a class="skip-link" href="#form">Skip to the form</a>
 
   <!-- ===================================================== HERO -->
-  <header class="hero hero--compact">
+  <header class="hero hero--compact hero--split">
     <div class="hero__media ph" aria-hidden="true">
       <img src="images/hero-1920.jpg" srcset="images/hero-960.jpg 960w, images/hero-1920.jpg 1920w" sizes="100vw" alt="" fetchpriority="high">
     </div>
@@ -58,6 +58,7 @@
       <a href="tel:+441313702949">0131 370 2949</a>
     </div>
 
+    <div class="hero__grid">
     <div class="hero__inner">
       <p class="hero__eyebrow">Edinburgh &amp; Lothians homeowners</p>
       <h1>Outgrown Your House, Not Your Street? Extend Your Edinburgh Home Instead of Moving.</h1>
@@ -65,7 +66,7 @@
            Sawmill confirms they design in-house (the FAQ currently says they introduce architects and engineers). -->
       <p class="hero__sub">Award-winning extensions and renovations in Edinburgh and the Lothians.</p>
 
-      <ul class="trust trust--strip" aria-label="Track record">
+      <ul class="trust trust--strip hero__proof" aria-label="Track record">
         <li>SHIA 2026 Winner</li>
         <li>Rated 5.0 on Google</li>
         <li>30 Years in Edinburgh</li>
@@ -73,58 +74,58 @@
       </ul>
 
       <!-- Verbatim excerpt from Martin T.'s Google review (sourced from the Trustindex widget on sawmill-contracts.co.uk). -->
-      <p class="hero__review"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span> “They managed to complete the project on time and with no major surprises to the budget.” <span class="who">Martin T., Google review</span></p>
+      <p class="hero__review hero__proof"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span> “They managed to complete the project on time and with no major surprises to the budget.” <span class="who">Martin T., Google review</span></p>
 
       <a href="#form" class="btn" data-cta>Book Your Free Consultation</a>
       <p class="friction">Free · No obligation</p>
     </div>
+
+    <!-- ===================================================== FORM (beside the hero on desktop, straight after it on mobile) -->
+    <section id="form" class="hero__form" aria-labelledby="form-title">
+      <h2 id="form-title">Book Your Free Consultation</h2>
+      <p class="hero__form-line">Tell us about your project and we'll call you to arrange it. Free, no obligation.</p>
+      <!-- Proof above the first field. Shown here on desktop; on mobile the same proof sits at the end of the hero, directly above this form. -->
+      <div class="form-proof">
+        <p class="form-proof__line"><span>SHIA 2026 Winner</span><span>Rated 5.0 on Google</span></p>
+        <p class="form-proof__review"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span> “They managed to complete the project on time and with no major surprises to the budget.” <span class="who">Martin T., Google review</span></p>
+      </div>
+      <div class="form-embed">
+        <!-- LEADCONNECTOR FORM EMBED (client-supplied: "Sawmill Form", ID ddWtqzlyplJ5HGMqCgtk)
+             - src is held in data-src; script.js adds UTM/click-ID params and then sets src
+               and loads https://link.msgsndr.com/js/form_embed.js.
+             - REDIRECT: set the form's "On submit → Redirect to URL" in LeadConnector to the live
+               thank-you.html address. Tick the option to pass/append query parameters if available
+               so UTMs survive to the thank-you page.
+             - HIDDEN UTM FIELDS: add hidden fields in the LeadConnector form builder with query keys
+               utm_source, utm_medium, utm_campaign, utm_content, utm_term, fbclid, gclid, ttclid, msclkid.
+               They cannot be added from this page. -->
+        <iframe
+          data-src="https://api.leadconnectorhq.com/widget/form/ddWtqzlyplJ5HGMqCgtk"
+          style="width:100%;height:100%;border:none;border-radius:8px"
+          id="inline-ddWtqzlyplJ5HGMqCgtk"
+          data-layout="{'id':'INLINE'}"
+          data-trigger-type="alwaysShow"
+          data-trigger-value=""
+          data-activation-type="alwaysActivated"
+          data-activation-value=""
+          data-deactivation-type="neverDeactivate"
+          data-deactivation-value=""
+          data-form-name="Sawmill Form"
+          data-height="786"
+          data-layout-iframe-id="inline-ddWtqzlyplJ5HGMqCgtk"
+          data-form-id="ddWtqzlyplJ5HGMqCgtk"
+          data-cookie-consent="true"
+          data-cookie-consent-provider="auto"
+          title="Sawmill Form"></iframe>
+        <noscript>
+          <iframe src="https://api.leadconnectorhq.com/widget/form/ddWtqzlyplJ5HGMqCgtk" style="width:100%;height:786px;border:none;border-radius:8px" title="Sawmill Form"></iframe>
+        </noscript>
+      </div>
+    </section>
+    </div>
   </header>
 
   <main>
-    <!-- ===================================================== FORM -->
-    <section id="form" class="section form-section" aria-labelledby="form-title">
-      <div class="wrap form-layout">
-        <div class="form-copy">
-          <span class="kicker">Free consultation</span>
-          <h2 id="form-title">Tell us about your project</h2>
-          <p>No obligation.</p>
-        </div>
-
-        <div class="form-embed">
-          <!-- LEADCONNECTOR FORM EMBED (client-supplied: "Sawmill Form", ID ddWtqzlyplJ5HGMqCgtk)
-               - src is held in data-src; script.js adds UTM/click-ID params and then sets src
-                 and loads https://link.msgsndr.com/js/form_embed.js.
-               - REDIRECT: set the form's "On submit → Redirect to URL" in LeadConnector to the live
-                 thank-you.html address. Tick the option to pass/append query parameters if available
-                 so UTMs survive to the thank-you page.
-               - HIDDEN UTM FIELDS: add hidden fields in the LeadConnector form builder with query keys
-                 utm_source, utm_medium, utm_campaign, utm_content, utm_term, fbclid, gclid, ttclid, msclkid.
-                 They cannot be added from this page. -->
-          <iframe
-            data-src="https://api.leadconnectorhq.com/widget/form/ddWtqzlyplJ5HGMqCgtk"
-            style="width:100%;height:100%;border:none;border-radius:8px"
-            id="inline-ddWtqzlyplJ5HGMqCgtk"
-            data-layout="{'id':'INLINE'}"
-            data-trigger-type="alwaysShow"
-            data-trigger-value=""
-            data-activation-type="alwaysActivated"
-            data-activation-value=""
-            data-deactivation-type="neverDeactivate"
-            data-deactivation-value=""
-            data-form-name="Sawmill Form"
-            data-height="786"
-            data-layout-iframe-id="inline-ddWtqzlyplJ5HGMqCgtk"
-            data-form-id="ddWtqzlyplJ5HGMqCgtk"
-            data-cookie-consent="true"
-            data-cookie-consent-provider="auto"
-            title="Sawmill Form"></iframe>
-          <noscript>
-            <iframe src="https://api.leadconnectorhq.com/widget/form/ddWtqzlyplJ5HGMqCgtk" style="width:100%;height:786px;border:none;border-radius:8px" title="Sawmill Form"></iframe>
-          </noscript>
-        </div>
-      </div>
-    </section>
-
     <!-- ===================================================== SOCIAL PROOF STRIP -->
     <section class="proofbar" aria-label="Awards and track record">
       <!-- Official logo files supplied by client (Drive). Association of Master Tradesmen logo not supplied — text only below. -->

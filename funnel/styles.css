@@ -460,7 +460,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .sticky-cta__call:hover { background: #d6d4d0; }
 @media (min-width: 900px) {
-  .sticky-cta { left: auto; right: 24px; bottom: 24px; padding: 0; background: none; border: 0; }
+  .sticky-cta { left: auto; right: 24px; bottom: 24px; padding: 0; background: none; border: 0; transform: translateY(calc(100% + 48px)); }
+  .sticky-cta.is-visible { transform: translateY(0); }
   .sticky-cta__call { display: none; }
   .sticky-cta .btn { min-width: 0; padding: 16px 26px; }
 }
@@ -577,14 +578,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .hero__review .stars { font-style: normal; color: var(--accent); letter-spacing: 1px; margin-right: 4px; }
 .hero__review .who { display: block; font-style: normal; font-size: 12px; opacity: 0.8; margin-top: 2px; }
 .hero--compact .friction { margin-top: 10px; }
-/* Pull the form up under the compact hero on phones */
-@media (max-width: 899px) {
-  .hero--compact + main .form-section { padding-top: 22px; }
-  .hero--compact + main .form-layout { gap: 14px; }
-  .hero--compact + main .form-copy h2 { font-size: 22px; }
-  .hero--compact + main .form-copy > p { margin-top: 4px; }
-  .hero--compact + main .form-copy .kicker { margin-bottom: 8px; }
-}
 @media (min-width: 900px) {
   .hero--compact { min-height: 86vh; }
   .hero--compact .hero__brand img { height: 72px; }
@@ -593,4 +586,40 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .hero--compact .hero__sub { font-size: 18px; margin: 16px auto 22px; }
   .trust--strip { font-size: 15px; margin-bottom: 18px; }
   .hero__review { font-size: 16px; margin-bottom: 26px; }
+}
+
+/* ==========================================================================
+   SPLIT HERO (v3) — form beside the hero on desktop, straight after it on mobile
+   ========================================================================== */
+.hero--split { display: block; }
+.hero__grid { position: relative; z-index: 2; }
+.hero__form {
+  position: relative; z-index: 2;
+  background: var(--paper); color: var(--ink); text-align: left;
+  padding: 24px var(--gutter) 32px;
+}
+.hero__form h2 { font-size: 26px; color: var(--ink); }
+.hero__form-line { margin: 8px 0 16px; color: var(--ink-soft); font-size: 16px; }
+.form-proof { display: none; }
+.hero__form .form-embed { background: var(--white); }
+@media (min-width: 960px) {
+  .hero--split { display: flex; }
+  .hero__grid {
+    width: 100%; max-width: var(--wide); margin: 0 auto;
+    display: grid; grid-template-columns: 1fr 480px; gap: 56px; align-items: center;
+    padding: 130px var(--gutter) 64px;
+  }
+  .hero--split .hero__inner { padding: 40px 0 0; max-width: none; text-align: left; align-self: start; }
+  .hero--split h1 { font-size: 46px; }
+  .hero--split .hero__sub { margin-left: 0; }
+  .hero--split .hero__proof { display: none; }
+  .hero__form { border-radius: 10px; padding: 28px 28px 20px; box-shadow: 0 18px 50px rgba(0,0,0,0.35); background: var(--white); }
+  .hero__form h2 { font-size: 34px; }
+  .form-proof { display: block; margin-bottom: 16px; padding: 12px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .form-proof__line { display: flex; flex-wrap: wrap; gap: 4px 16px; font-weight: 700; font-size: 14px; }
+  .form-proof__line span::before { content: ""; display: inline-block; vertical-align: middle; margin: -2px 8px 0 0; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+  .form-proof__review { margin-top: 6px; font-size: 14px; font-style: italic; color: var(--ink-soft); line-height: 1.45; }
+  .form-proof__review .stars { font-style: normal; color: var(--accent); margin-right: 4px; }
+  .form-proof__review .who { font-style: normal; font-size: 12px; margin-left: 4px; }
+  .hero__form .form-embed { background: var(--paper); }
 }
