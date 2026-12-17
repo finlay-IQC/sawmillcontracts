@@ -48,7 +48,7 @@
   <a class="skip-link" href="#form">Skip to the form</a>
 
   <!-- ===================================================== HERO -->
-  <header class="hero">
+  <header class="hero hero--compact hero--split">
     <div class="hero__media ph" aria-hidden="true">
       <img src="images/hero-1920.jpg" srcset="images/hero-960.jpg 960w, images/hero-1920.jpg 1920w" sizes="100vw" alt="" fetchpriority="high">
     </div>
@@ -58,67 +58,74 @@
       <a href="tel:+441313702949">0131 370 2949</a>
     </div>
 
+    <div class="hero__grid">
     <div class="hero__inner">
-      <p class="hero__eyebrow">For Edinburgh homeowners planning an extension or full renovation</p>
-      <h1>Love where you live. Don't move — improve.</h1>
-      <p class="hero__sub">Award-winning extensions and full renovations that make the home you already love fit the way you live now.</p>
-      <a href="#form" class="btn" data-cta>Book Your Free Consultation</a>
-      <p class="friction">Free. Takes less than 2 minutes. No obligation.</p>
+      <p class="hero__eyebrow">Edinburgh &amp; Lothians homeowners</p>
+      <h1>Outgrown Your House, Not Your Street? Extend Your Edinburgh Home Instead of Moving.</h1>
+      <!-- [CONFIRM] Copy doc adds "Design and build, one team from first drawing to handover." Held back until
+           Sawmill confirms they design in-house (the FAQ currently says they introduce architects and engineers). -->
+      <p class="hero__sub">Award-winning extensions and renovations in Edinburgh and the Lothians.</p>
 
-      <ul class="trust" aria-label="Why homeowners trust us">
-        <li>SHIA 2026 Winner — Scotland's Best Home Extension Company</li>
-        <li>Federation of Master Builders</li>
+      <ul class="trust trust--strip hero__proof" aria-label="Track record">
+        <li>SHIA 2026 Winner</li>
         <li>Rated 5.0 on Google</li>
-        <li>Projects from £200,000</li>
+        <li>30 Years in Edinburgh</li>
+        <li>100+ Projects</li>
       </ul>
+
+      <!-- Verbatim excerpt from Martin T.'s Google review (sourced from the Trustindex widget on sawmill-contracts.co.uk). -->
+      <p class="hero__review hero__proof"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span> “They managed to complete the project on time and with no major surprises to the budget.” <span class="who">Martin T., Google review</span></p>
+
+      <a href="#form" class="btn" data-cta>Book Your Free Consultation</a>
+      <p class="friction">Free · No obligation</p>
+    </div>
+
+    <!-- ===================================================== FORM (beside the hero on desktop, straight after it on mobile) -->
+    <section id="form" class="hero__form" aria-labelledby="form-title">
+      <h2 id="form-title">Book Your Free Consultation</h2>
+      <p class="hero__form-line">Tell us about your project and we'll call you to arrange it. Free, no obligation.</p>
+      <!-- Proof above the first field. Shown here on desktop; on mobile the same proof sits at the end of the hero, directly above this form. -->
+      <div class="form-proof">
+        <p class="form-proof__line"><span>SHIA 2026 Winner</span><span>Rated 5.0 on Google</span><span>100+ Projects</span></p>
+        <p class="form-proof__review"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span> “They managed to complete the project on time and with no major surprises to the budget.” <span class="who">Martin T., Google review</span></p>
+      </div>
+      <div class="form-embed">
+        <!-- LEADCONNECTOR FORM EMBED (client-supplied: "Sawmill Form", ID ddWtqzlyplJ5HGMqCgtk)
+             - src is held in data-src; script.js adds UTM/click-ID params and then sets src
+               and loads https://link.msgsndr.com/js/form_embed.js.
+             - REDIRECT: set the form's "On submit → Redirect to URL" in LeadConnector to the live
+               thank-you.html address. Tick the option to pass/append query parameters if available
+               so UTMs survive to the thank-you page.
+             - HIDDEN UTM FIELDS: add hidden fields in the LeadConnector form builder with query keys
+               utm_source, utm_medium, utm_campaign, utm_content, utm_term, fbclid, gclid, ttclid, msclkid.
+               They cannot be added from this page. -->
+        <iframe
+          data-src="https://api.leadconnectorhq.com/widget/form/ddWtqzlyplJ5HGMqCgtk"
+          style="width:100%;height:100%;border:none;border-radius:8px"
+          id="inline-ddWtqzlyplJ5HGMqCgtk"
+          data-layout="{'id':'INLINE'}"
+          data-trigger-type="alwaysShow"
+          data-trigger-value=""
+          data-activation-type="alwaysActivated"
+          data-activation-value=""
+          data-deactivation-type="neverDeactivate"
+          data-deactivation-value=""
+          data-form-name="Sawmill Form"
+          data-height="786"
+          data-layout-iframe-id="inline-ddWtqzlyplJ5HGMqCgtk"
+          data-form-id="ddWtqzlyplJ5HGMqCgtk"
+          data-cookie-consent="true"
+          data-cookie-consent-provider="auto"
+          title="Sawmill Form"></iframe>
+        <noscript>
+          <iframe src="https://api.leadconnectorhq.com/widget/form/ddWtqzlyplJ5HGMqCgtk" style="width:100%;height:786px;border:none;border-radius:8px" title="Sawmill Form"></iframe>
+        </noscript>
+      </div>
+    </section>
     </div>
   </header>
 
   <main>
-    <!-- ===================================================== FORM -->
-    <section id="form" class="section form-section" aria-labelledby="form-title">
-      <div class="wrap form-layout">
-        <div class="form-copy">
-          <span class="kicker">Free consultation</span>
-          <h2 id="form-title">Tell us about your project</h2>
-          <p>Under 2 minutes. No obligation.</p>
-        </div>
-
-        <div class="form-embed">
-          <!-- LEADCONNECTOR FORM EMBED (client-supplied: "Sawmill Form", ID ddWtqzlyplJ5HGMqCgtk)
-               - src is held in data-src; script.js adds UTM/click-ID params and then sets src
-                 and loads https://link.msgsndr.com/js/form_embed.js.
-               - REDIRECT: set the form's "On submit → Redirect to URL" in LeadConnector to the live
-                 thank-you.html address. Tick the option to pass/append query parameters if available
-                 so UTMs survive to the thank-you page.
-               - HIDDEN UTM FIELDS: add hidden fields in the LeadConnector form builder with query keys
-                 utm_source, utm_medium, utm_campaign, utm_content, utm_term, fbclid, gclid, ttclid, msclkid.
-                 They cannot be added from this page. -->
-          <iframe
-            data-src="https://api.leadconnectorhq.com/widget/form/ddWtqzlyplJ5HGMqCgtk"
-            style="width:100%;height:100%;border:none;border-radius:8px"
-            id="inline-ddWtqzlyplJ5HGMqCgtk"
-            data-layout="{'id':'INLINE'}"
-            data-trigger-type="alwaysShow"
-            data-trigger-value=""
-            data-activation-type="alwaysActivated"
-            data-activation-value=""
-            data-deactivation-type="neverDeactivate"
-            data-deactivation-value=""
-            data-form-name="Sawmill Form"
-            data-height="786"
-            data-layout-iframe-id="inline-ddWtqzlyplJ5HGMqCgtk"
-            data-form-id="ddWtqzlyplJ5HGMqCgtk"
-            data-cookie-consent="true"
-            data-cookie-consent-provider="auto"
-            title="Sawmill Form"></iframe>
-          <noscript>
-            <iframe src="https://api.leadconnectorhq.com/widget/form/ddWtqzlyplJ5HGMqCgtk" style="width:100%;height:786px;border:none;border-radius:8px" title="Sawmill Form"></iframe>
-          </noscript>
-        </div>
-      </div>
-    </section>
-
     <!-- ===================================================== SOCIAL PROOF STRIP -->
     <section class="proofbar" aria-label="Awards and track record">
       <!-- Official logo files supplied by client (Drive). Association of Master Tradesmen logo not supplied — text only below. -->
@@ -138,94 +145,187 @@
       </div>
     </section>
 
-    <!-- ===================================================== PROBLEM -->
+    <!-- ===================================================== PROBLEM (Section 3) -->
     <section class="section section--dark" aria-labelledby="problem-title">
       <div class="wrap">
         <div class="section-head">
           <span class="kicker">Sound familiar?</span>
-          <h2 id="problem-title">Moving feels wrong. Building feels risky.</h2>
+          <h2 id="problem-title">Moving Feels Wrong. Building Feels Risky.</h2>
         </div>
         <ul class="problems">
           <li>
             <span class="num">01</span>
             <h3>The house no longer fits</h3>
-            <p>You need more space, but you don't want to leave your street, your schools or your neighbours.</p>
+            <p>You need more space, but don't want to leave your street, schools or neighbours.</p>
           </li>
           <li>
             <span class="num">02</span>
-            <h3>Builders who quote, then vanish</h3>
-            <p>You get a price, and then the calls and texts stop.</p>
+            <h3>The kitchen's had its day</h3>
+            <p>Dark, cramped and cut off from the garden.</p>
           </li>
           <li>
             <span class="num">03</span>
-            <h3>Over time and over budget</h3>
-            <p>You have heard the stories, and you don't want to live one.</p>
+            <h3>Builders who vanish</h3>
+            <p>You get a price, then the calls stop.</p>
           </li>
           <li>
             <span class="num">04</span>
+            <h3>Over time and over budget</h3>
+            <p>You've heard the horror stories.</p>
+          </li>
+          <li>
+            <span class="num">05</span>
+            <h3>Juggling trades</h3>
+            <p>Architect, builder, electrician, and nobody owning the job.</p>
+          </li>
+          <li>
+            <span class="num">06</span>
             <h3>Not sure who to trust</h3>
-            <p>Every builder says they are the best, so how do you choose?</p>
+            <p>Every builder says they're the best.</p>
           </li>
         </ul>
       </div>
     </section>
 
-    <!-- ===================================================== MECHANISM -->
+    <!-- ===================================================== OUTCOME (Section 4) -->
+    <section class="split split--reverse" aria-labelledby="outcome-title">
+      <div class="split__image ph">
+        <!-- Real Sawmill project photo (after). Copy doc asks for a real before/after; no before photos supplied. -->
+        <img src="images/project-2-1920.jpg" srcset="images/project-2-960.jpg 960w, images/project-2-1920.jpg 1920w" sizes="(min-width: 900px) 50vw, 100vw" alt="Modern rear extension with full-height glazing opening onto the garden, built by Sawmill Contracts" loading="lazy" decoding="async">
+      </div>
+      <div class="split__copy">
+        <span class="kicker">Imagine this instead</span>
+        <h2 id="outcome-title">A Bigger, Brighter Home. Without Leaving the Street You Love.</h2>
+        <ul class="gets">
+          <li>A kitchen extension that opens onto the garden</li>
+          <li>Room for everyone to cook, eat, play and work</li>
+          <!-- [CONFIRM] "Design and build handled for you" held back until Sawmill confirms they handle design. -->
+          <li>Honest updates from first call to final day</li>
+          <li>Far less stress than moving</li>
+        </ul>
+        <a href="#form" class="btn" data-cta>Book Your Free Consultation</a>
+      </div>
+    </section>
+
+    <!-- ===================================================== REVIEWS (Section 5) -->
+    <!-- Real Google reviews from Sawmill Contracts Ltd's Google Business Profile (via the Trustindex widget on
+         sawmill-contracts.co.uk). Exact wording; "…" marks where the review was shortened.
+         [CONFIRM] Photos are real Sawmill projects but NOT confirmed as each reviewer's own project.
+         Swap in the matching photos once Sawmill confirms which project belongs to which review. -->
+    <section class="section section--paper reviews-v3" aria-labelledby="reviews-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">Reviews</span>
+          <h2 id="reviews-title">Rated 5.0 on Google by Edinburgh Homeowners</h2>
+        </div>
+        <article class="review-row">
+          <h3 class="review-row__head">On time. No budget surprises.</h3>
+          <blockquote class="review-row__quote">
+            <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <p>“From the initial consultation to the final touches, their team demonstrated exceptional professionalism… They managed to complete the project on time and with no major surprises to the budget.”</p>
+            <cite>Martin T. · Major home renovation · Google review</cite>
+          </blockquote>
+          <div class="review-row__img ph">
+            <img src="images/project-1-1920.jpg" srcset="images/project-1-960.jpg 960w, images/project-1-1920.jpg 1920w" sizes="(min-width: 900px) 45vw, 100vw" alt="Single-storey rear extension opening onto a patio, by Sawmill Contracts" loading="lazy" decoding="async">
+          </div>
+        </article>
+        <article class="review-row">
+          <h3 class="review-row__head">Excellent workmanship, on budget.</h3>
+          <blockquote class="review-row__quote">
+            <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <p>“Sawmill completed a single story extension to our grade A listed cottage. The standard of workmanship was excellent… The project was completed to the agreed budget.”</p>
+            <cite>Martin B. · Extension to a listed cottage · Google review</cite>
+          </blockquote>
+          <div class="review-row__img ph">
+            <img src="images/project-4-1920.jpg" srcset="images/project-4-960.jpg 960w, images/project-4-1920.jpg 1920w" sizes="(min-width: 900px) 45vw, 100vw" alt="Kitchen-diner extension with wide sliding doors, by Sawmill Contracts" loading="lazy" decoding="async">
+          </div>
+        </article>
+        <article class="review-row">
+          <h3 class="review-row__head">Planned properly. Would use again.</h3>
+          <blockquote class="review-row__quote">
+            <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <p>“Perfect planning from Michael and his team. Carried out work as agreed and in good time. Would use again.”</p>
+            <cite>Scott L. · Google review</cite>
+          </blockquote>
+          <div class="review-row__img ph">
+            <img src="images/project-3-1920.jpg" srcset="images/project-3-960.jpg 960w, images/project-3-1920.jpg 1920w" sizes="(min-width: 900px) 45vw, 100vw" alt="Extension with doors opening onto a new patio, by Sawmill Contracts" loading="lazy" decoding="async">
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================== WHY SAWMILL (Section 6) -->
     <section class="mech" aria-labelledby="mech-title">
       <div class="mech__image ph">
         <img src="images/mechanism-1920.jpg" srcset="images/mechanism-960.jpg 960w, images/mechanism-1920.jpg 1920w" sizes="100vw" alt="Bright garden room extension with full-height glazing, built by Sawmill Contracts" loading="lazy" decoding="async">
       </div>
       <div class="mech__panel">
-        <span class="kicker">Why it's different</span>
-        <h2 id="mech-title">Fewer projects. Full attention on yours.</h2>
+        <span class="kicker">Why Sawmill</span>
+        <h2 id="mech-title">Fewer Projects. Full Attention on Yours.</h2>
         <ul class="mech__points">
           <li>
             <strong>Quality over volume</strong>
-            <span>You get a builder who isn't stretched across too many jobs.</span>
+            <span>Builders aren't stretched across too many jobs.</span>
           </li>
           <li>
             <strong>You always know where things stand</strong>
-            <span>Clear, honest updates from the first call to the final day.</span>
+            <span>Honest updates from first call to final day.</span>
           </li>
-          <li>
-            <strong>A long-term client, not a one-off job</strong>
-            <span>You are treated as someone we want to know for years.</span>
-          </li>
+          <!-- [CONFIRM] "Design and build, one team. No trades to chase. One point of contact." held back until Sawmill confirms. -->
           <li>
             <strong>The awards back it up</strong>
-            <span>Named Scotland's Best Home Extension Company at the SHIA 2026.</span>
+            <span>SHIA 2026: Scotland's Best Home Extension Company.</span>
           </li>
         </ul>
       </div>
     </section>
 
-    <!-- ===================================================== HOW IT WORKS -->
+    <!-- ===================================================== THE OFFER (Section 7) -->
+    <section class="split" aria-labelledby="get-title">
+      <div class="split__image ph">
+        <img src="images/call-1920.jpg" srcset="images/call-960.jpg 960w, images/call-1920.jpg 1920w" sizes="100vw" alt="Kitchen and dining room opening into a new extension" loading="lazy" decoding="async">
+      </div>
+      <div class="split__copy">
+        <span class="kicker">Your free consultation</span>
+        <h2 id="get-title">What You Get From Your Free Consultation</h2>
+        <ul class="gets">
+          <li>An honest view on extending versus moving</li>
+          <li>A clear picture of scope and timeline</li>
+          <li>A straight answer on whether your budget is realistic</li>
+          <li>Answers to your questions before you commit</li>
+          <li>No pressure. No hard sell.</li>
+        </ul>
+        <a href="#form" class="btn" data-cta>Book Your Free Consultation</a>
+      </div>
+    </section>
+
+    <!-- ===================================================== HOW IT WORKS (Section 8) -->
     <section class="section section--orange" aria-labelledby="how-title">
       <div class="wrap">
         <div class="section-head">
           <span class="kicker">How it works</span>
-          <h2 id="how-title">Three simple steps to a clear plan</h2>
+          <h2 id="how-title">Three Simple Steps to a Clear Plan</h2>
         </div>
         <ol class="steps">
           <li>
             <span class="n" aria-hidden="true">1</span>
             <div>
-              <h3>Complete the short form</h3>
-              <p>It takes under 2 minutes.</p>
+              <h3>Fill in the short form</h3>
+              <p>Tell us about your home and plans.</p>
             </div>
           </li>
           <li>
             <span class="n" aria-hidden="true">2</span>
             <div>
-              <h3>Have a free consultation call</h3>
-              <p>Talk through your home, your plans and your budget with the team.</p>
+              <h3>Have your free consultation</h3>
+              <p>Talk through your home, plans and budget.</p>
             </div>
           </li>
           <li>
             <span class="n" aria-hidden="true">3</span>
             <div>
               <h3>Get a clear, honest plan</h3>
-              <p>You get a clear plan, an honest timeline and an accurate quote.</p>
+              <p>Scope, timeline and next steps for an accurate quote.</p>
             </div>
           </li>
         </ol>
@@ -235,32 +335,12 @@
       </div>
     </section>
 
-    <!-- ===================================================== WHAT YOU GET -->
-    <section class="split" aria-labelledby="get-title">
-      <div class="split__image ph">
-        <img src="images/call-1920.jpg" srcset="images/call-960.jpg 960w, images/call-1920.jpg 1920w" sizes="100vw" alt="Kitchen and dining room opening into a new extension" fetchpriority="high">
-      </div>
-      <div class="split__copy">
-        <span class="kicker">Your free call</span>
-        <h2 id="get-title">What you get from the call</h2>
-        <ul class="gets">
-          <li>An honest view on whether extending makes more sense than moving.</li>
-          <li>A clear idea of what your project involves and how long it takes.</li>
-          <li>A straight answer on whether your budget is realistic.</li>
-          <li>Answers to your questions before you commit to anything.</li>
-          <li>No pressure and no hard sell.</li>
-        </ul>
-        <a href="#form" class="btn" data-cta>Book Your Free Consultation</a>
-      </div>
-    </section>
-
-    <!-- ===================================================== PROOF -->
+    <!-- ===================================================== THE WORK (Section 9) -->
     <section class="proof" aria-labelledby="proof-title">
       <div class="wrap">
         <div class="section-head">
           <span class="kicker">The work</span>
-          <h2 id="proof-title">Award-winning homes across Edinburgh</h2>
-          <p>A few of the homes Sawmill Contracts has extended and renovated.</p>
+          <h2 id="proof-title">Award-Winning Homes Across Edinburgh</h2>
         </div>
       </div>
 
@@ -270,81 +350,46 @@
       <div class="gallery">
         <figure class="ph">
           <img src="images/project-1-1920.jpg" srcset="images/project-1-960.jpg 960w, images/project-1-1920.jpg 1920w" sizes="(min-width: 800px) 50vw, 100vw" alt="Single-storey rear extension, opening the house onto the garden" loading="lazy" decoding="async">
-          <figcaption><b>Single-storey rear extension</b> — the house now opens onto the garden</figcaption>
+          <figcaption>Single-storey rear extension</figcaption>
         </figure>
         <figure class="ph">
           <img src="images/project-2-1920.jpg" srcset="images/project-2-960.jpg 960w, images/project-2-1920.jpg 1920w" sizes="(min-width: 800px) 50vw, 100vw" alt="Contemporary rear extension with full-height glazing" loading="lazy" decoding="async">
-          <figcaption><b>Contemporary extension</b> — full-height glazing and a bright new living space</figcaption>
+          <figcaption>Contemporary extension</figcaption>
         </figure>
         <figure class="ph">
           <img src="images/project-3-1920.jpg" srcset="images/project-3-960.jpg 960w, images/project-3-1920.jpg 1920w" sizes="(min-width: 800px) 50vw, 100vw" alt="Extension and new patio, with living space that opens onto the garden" loading="lazy" decoding="async">
-          <figcaption><b>Extension and patio</b> — living space that steps straight outside</figcaption>
+          <figcaption>Extension and patio</figcaption>
         </figure>
         <figure class="ph">
           <img src="images/project-4-1920.jpg" srcset="images/project-4-960.jpg 960w, images/project-4-1920.jpg 1920w" sizes="(min-width: 800px) 50vw, 100vw" alt="Kitchen-diner extension with wide sliding doors" loading="lazy" decoding="async">
-          <figcaption><b>Kitchen-diner extension</b> — room for the whole family, with wide sliding doors</figcaption>
+          <figcaption>Kitchen-diner extension</figcaption>
         </figure>
       </div>
 
-      <!-- REVIEWS — real Google reviews, copied from the Trustindex widget on sawmill-contracts.co.uk
-           (published on Sawmill Contracts Ltd's Google Business Profile). Excerpts only; wording unchanged. -->
-      <div class="reviews" aria-labelledby="reviews-title">
-        <div class="reviews__head wrap">
-          <h3 id="reviews-title" class="reviews__rating"><span class="stars" aria-hidden="true">★★★★★</span> 5.0 on Google</h3>
-          <p>What homeowners say, in their own words.</p>
-        </div>
-        <div class="quote-band">
-          <div class="ph">
-            <img src="images/mechanism-1920.jpg" srcset="images/mechanism-960.jpg 960w, images/mechanism-1920.jpg 1920w" sizes="100vw" alt="" loading="lazy" decoding="async">
-          </div>
-          <blockquote>
-            <p>“From the initial consultation to the final touches, their team demonstrated exceptional professionalism… They managed to complete the project on time and with no major surprises to the budget.”</p>
-            <cite>Martin T. — major home renovation · Google review</cite>
-          </blockquote>
-        </div>
-        <div class="reviews__pair">
-          <div class="quote-tile">
-            <div class="ph">
-              <img src="images/call-1920.jpg" srcset="images/call-960.jpg 960w, images/call-1920.jpg 1920w" sizes="(min-width: 800px) 50vw, 100vw" alt="" loading="lazy" decoding="async">
-            </div>
-            <blockquote>
-              <p>“Sawmill completed a single story extension to our grade A listed cottage. The standard of workmanship was excellent… The project was completed to the agreed budget.”</p>
-              <cite>Martin B. — single-storey extension · Google review</cite>
-            </blockquote>
-          </div>
-          <div class="quote-tile">
-            <div class="ph">
-              <img src="images/hero-1920.jpg" srcset="images/hero-960.jpg 960w, images/hero-1920.jpg 1920w" sizes="(min-width: 800px) 50vw, 100vw" alt="" loading="lazy" decoding="async">
-            </div>
-            <blockquote>
-              <p>“Perfect planning from Michael and his team. Carried out work as agreed and in good time. Would use again.”</p>
-              <cite>Scott L. · Google review</cite>
-            </blockquote>
-          </div>
-        </div>
-      </div>
+    </section>
 
+    <!-- ===================================================== AWARDS & MEMBERSHIPS (Section 10) -->
+    <section class="proof awards-v3" aria-labelledby="awards-title">
       <div class="badges">
         <div class="wrap">
+          <div class="section-head">
+            <span class="kicker">Awards &amp; memberships</span>
+            <h2 id="awards-title">Recognised Across Scotland</h2>
+          </div>
           <div class="badges__logos">
             <img src="images/logo-shia-2026.png" width="228" height="240" alt="Scottish Home Improvement Awards 2026 Winner" loading="lazy">
             <img src="images/logo-shia-2024.png" width="228" height="240" alt="Scottish Home Improvement Awards 2024 Winner" loading="lazy">
             <img src="images/logo-fmb.png" class="wide" width="240" height="120" alt="Federation of Master Builders member" loading="lazy">
-            <img src="images/logo-trusted-trader.png" width="192" height="240" alt="Edinburgh Trusted Trader" loading="lazy">
+            <img src="images/logo-trusted-trader.png" width="192" height="240" alt="Scotland Trusted Trader" loading="lazy">
             <img src="images/logo-safecontractor.png" width="197" height="145" alt="SafeContractor Approved" loading="lazy">
-            <img src="images/logo-castle-view.png" class="wide on-light" width="398" height="240" alt="Castle View Group" loading="lazy">
           </div>
-          <ul class="badges__grid" aria-label="Awards and memberships">
+          <ul class="badges__grid" aria-label="Awards">
             <li><span class="yr">SHIA 2026</span><span class="what">Winner<small>Scotland's Best Home Extension Company</small></span></li>
             <li><span class="yr">SHIA 2026</span><span class="what">Highly Recommended<small>Scotland's Home and Renovation of the Year</small></span></li>
             <li><span class="yr">SHIA 2025</span><span class="what">Highly Recommended<small>Scotland's Home of the Year</small></span></li>
             <li><span class="yr">SHIA 2024</span><span class="what">Winner<small>Scotland's Best Extension/Conversion Company</small></span></li>
-            <li><span class="yr">Member</span><span class="what">Federation of Master Builders</span></li>
-            <li><span class="yr">Member</span><span class="what">Scotland Trusted Traders</span></li>
-            <li><span class="yr">Member</span><span class="what">Association of Master Tradesmen</span></li>
-            <li><span class="yr">Approved</span><span class="what">SafeContractor</span></li>
-            <li><span class="yr">Record</span><span class="what">30 years building, 100+ projects completed</span></li>
           </ul>
+          <p class="awards-v3__members"><span>Members:</span> FMB · Scotland Trusted Traders · AMT · SafeContractor approved</p>
           <a href="#form" class="btn" data-cta>Book Your Free Consultation</a>
         </div>
       </div>
@@ -395,7 +440,7 @@
         <h2 id="final-title">Stay where you are. Make it fit.</h2>
         <p class="lead">Keep the street, the schools and the neighbours, and get the space your family needs.</p>
         <a href="#form" class="btn" data-cta>Book Your Free Consultation</a>
-        <p class="friction">Free. Under 2 minutes. No obligation.</p>
+        <p class="friction">Free · No obligation</p>
         <p class="phone-line">Or call <a href="tel:+441313702949">0131 370 2949</a></p>
       </div>
     </section>
