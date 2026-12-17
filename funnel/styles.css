@@ -623,3 +623,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .form-proof__review .who { font-style: normal; font-size: 12px; margin-left: 4px; }
   .hero__form .form-embed { background: var(--paper); }
 }
+
+/* Split with the image on the right on desktop (v3 outcome section) */
+@media (min-width: 900px) {
+  .split--reverse .split__image { order: 2; }
+}
