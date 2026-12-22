@@ -257,7 +257,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   border-radius: 8px;
 }
 .form-embed iframe { display: block; width: 100%; min-height: 786px; border: 0; }
-.form-embed--survey iframe { min-height: 420px; }
+.form-embed--survey { min-height: 0; }
+.form-embed--survey iframe { min-height: 460px; }
 
 /* ==========================================================================
    PROBLEM
