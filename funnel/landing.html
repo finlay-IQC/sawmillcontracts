@@ -427,6 +427,12 @@
       .formcard__pills .formcard__stars .stars{font-size:9.5px;letter-spacing:.3px}
     }
     .formcard.is-popup .formcard__pills{position:static;justify-content:flex-start;flex-wrap:wrap;padding-right:56px;margin-bottom:10px}
+
+    /* v5.1: form card tighter + survey full-width on mobile (layout only; GHL still sizes and shows the survey itself) */
+    @media (max-width:959px){
+      .formcard{padding-bottom:6px}
+      .formcard .form-embed{margin-left:-14px;margin-right:-14px}
+    }
   </style>
 </head>
 <body>
