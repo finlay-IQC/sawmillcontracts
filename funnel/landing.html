@@ -430,7 +430,7 @@
 
     /* survey hugs its real height once GHL has drawn it (no empty band under it) and runs edge-to-edge on mobile */
     .form-embed.is-loaded{min-height:0}
-    .form-embed.is-loaded iframe{min-height:0 !important}
+    .form-embed.is-loaded iframe[data-sized]{min-height:0 !important}
     @media (max-width:959px){
       .formcard{padding-bottom:4px}
       .form-embed{margin:0 -14px}
@@ -852,6 +852,10 @@
     window.addEventListener("message", function(e){
       if (!/leadconnectorhq\.com|msgsndr\.com/.test(e.origin || "")) return;
       var d = typeof e.data === "string" ? e.data : JSON.stringify(e.data || "");
+      /* GHL reports its real height as "[iFrameSizer]<id>:<height>:<width>:<type>": size the frame to it exactly */
+      var m = /^\[iFrameSizer\]([^:]+):(\d+(?:\.\d+)?):/.exec(d);
+      if (m) { var fr = document.getElementById(m[1]); var h = Math.ceil(parseFloat(m[2]));
+        if (fr && h > 120) { fr.style.height = h + "px"; fr.dataset.sized = "1"; } }
       if (/iframeLoaded|mutationObserver/.test(d)) setTimeout(done, 150);   /* GHL: survey has drawn */
     });
     setTimeout(function(){ if (!ready) { var w = box.querySelector(".form-slow"); if (w) w.hidden = false; ev("survey_slow"); } }, 7000);
