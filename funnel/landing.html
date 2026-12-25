@@ -427,6 +427,16 @@
       .formcard__pills .formcard__stars .stars{font-size:9.5px;letter-spacing:.3px}
     }
     .formcard.is-popup .formcard__pills{position:static;justify-content:flex-start;flex-wrap:wrap;padding-right:56px;margin-bottom:10px}
+
+    /* survey hugs its real height once GHL has drawn it (no empty band under it) and runs edge-to-edge on mobile */
+    .form-embed.is-loaded{min-height:0}
+    .form-embed.is-loaded iframe{min-height:0 !important}
+    @media (max-width:959px){
+      .formcard{padding-bottom:4px}
+      .form-embed{margin:0 -14px}
+      .form-embed iframe{border-radius:0 !important}
+      .formcard__line{margin-bottom:0}
+    }
   </style>
 </head>
 <body>
