@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Extend or Renovate Your Edinburgh Home | Sawmill Contracts</title>
-  <meta name="description" content="Award-winning extensions and full renovations for Edinburgh homeowners. Rated 5.0 on Google. Book your free consultation.">
+  <meta name="description" content="Award-winning extensions and full renovations for Edinburgh homeowners. Rated 5.0 on Google. Book your free site visit.">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#14232a">
 
@@ -32,7 +32,7 @@
         t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
         y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "zt3jmlvfyc");
-    clarity("set", "page_version", "v4-review-led");
+    clarity("set", "page_version", "v5-mobile-site-visit");
   </script>
   <!-- End Microsoft Clarity -->
 
@@ -184,6 +184,11 @@
     .form-skel b{display:block;height:46px;border-radius:8px;background:linear-gradient(90deg,#eceae6 25%,#f6f5f2 50%,#eceae6 75%);background-size:300% 100%;animation:skel 1.2s ease-in-out infinite}
     .form-skel span{font-size:13px;color:var(--muted);text-align:center;margin-top:4px}
     .is-loaded>.form-skel{display:none}
+    .form-skel .form-slow{display:block;font-style:normal;font-size:13.5px;color:var(--ink);background:#fff4e6;border:1px solid var(--accent);
+      border-radius:8px;padding:10px 12px;text-align:center;margin-top:6px}
+    .form-skel .form-slow a{color:var(--accent-dark);font-weight:900}
+    .form-skel .form-slow[hidden]{display:none}
+    .is-loaded .form-slow{display:none}
     @keyframes skel{from{background-position:100% 0}to{background-position:0 0}}
     @media (prefers-reduced-motion:reduce){.form-skel i,.form-skel b{animation:none}}
     .form-embed iframe{display:block}
@@ -349,6 +354,79 @@
       .marquee__track{animation:none}
       .modal[open],.modal[open]::backdrop{animation:none}
     }
+
+    /* ===== v5 MOBILE REFINEMENT (Facebook / Instagram in-app first) ===== */
+    .formcard__bridge{display:flex;gap:8px;align-items:flex-start;font-size:13px;line-height:1.45;color:var(--muted);
+      background:#f6f5f2;border-radius:8px;padding:8px 10px;margin:10px 0 6px}
+    .formcard__bridge::before{content:"";flex:0 0 14px;height:14px;margin-top:2px;border-radius:50%;
+      background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 7v6M12 16.5v.5' stroke='%23111' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") center/10px no-repeat}
+    .herocard-img--mob{display:none}
+    @media (max-width:959px){
+      .herocard-img--desk{display:none}
+      .herocard-img--mob{display:block;margin:28px auto 0;max-width:520px}
+      .topbar .wrap{height:60px}
+      .topbar img{height:40px}
+      .topbar a.tel{font-size:14px;min-height:40px;padding:0 12px}
+      .hero__grid{padding-top:60px}
+      .hero__copy{padding-top:14px}
+      .eyebrow{font-size:11px;padding:5px 11px;letter-spacing:1.3px}
+      .hero h1{font-size:clamp(31px,8.6vw,42px);line-height:1.04;margin:12px 0 10px}
+      .hero__sub{font-size:15.5px;line-height:1.5;max-width:34ch}
+      .formcard{margin-top:22px;padding:20px 14px 6px;border-radius:16px}
+      .formcard h2{font-size:24px}
+      .formcard__line{font-size:14.5px;margin-top:4px}
+      .form-embed{min-height:400px}
+      .form-embed iframe{min-height:400px !important}
+      .hero__side{padding-bottom:36px}
+      .proofstrip.proofstrip--underform{margin-top:14px}
+      .section{padding:48px 0}
+      .section-head{margin-bottom:24px}
+      .cta-center{margin-top:28px}
+      .proofbar .wrap{padding-top:22px;padding-bottom:22px}
+      .proofbar__stats{gap:16px 12px}
+    }
+
+    /* ===== v5 popup: the hero form card lifted into a popup (same survey, no reload) ===== */
+    .formcard__close{display:none}
+
+    .popup-backdrop{position:fixed;inset:0;z-index:79;background:rgba(10,18,22,.74);animation:fadeIn .2s ease}
+    .popup-backdrop[hidden]{display:none}
+    body.modal-open .hero__grid{z-index:90}
+    .formcard.is-popup{position:fixed;z-index:95;left:0;right:0;bottom:0;margin:0;max-height:92vh;overflow-y:auto;
+      -webkit-overflow-scrolling:touch;border-radius:20px 20px 0 0;padding:18px 16px 10px;box-shadow:0 -20px 60px rgba(0,0,0,.4);
+      animation:sheetIn .3s var(--ease-out)}
+    .formcard.is-popup .formcard__badge{position:static;display:inline-block;margin:0 0 10px}
+    .formcard.is-popup h2{padding-right:52px}
+    .formcard.is-popup .formcard__close{display:flex;position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;
+      border:1px solid var(--line);background:#fff;cursor:pointer;align-items:center;justify-content:center;color:var(--ink)}
+    .formcard__close svg{width:18px;height:18px}
+    .formcard.is-popup .formcard__popproof{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 6px}
+    .formcard__popproof>span{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:700;color:var(--charcoal);
+      background:#f6f5f2;border:1px solid var(--grey);border-radius:999px;padding:5px 10px}
+    .formcard__popproof .stars{font-size:11px;letter-spacing:1px}
+    @media (min-width:700px){
+      .formcard.is-popup{left:50%;top:50%;bottom:auto;right:auto;width:min(560px,92vw);max-height:90vh;transform:translate(-50%,-50%);
+        border-radius:20px;padding:24px 24px 12px;animation:popIn .25s var(--ease-out)}
+    }
+    @keyframes sheetIn{from{transform:translateY(40px);opacity:0}}
+    @keyframes popIn{from{opacity:0}}
+    @keyframes fadeIn{from{opacity:0}}
+    @media (prefers-reduced-motion:reduce){.formcard.is-popup,.popup-backdrop{animation:none}}
+
+    /* rating pill: mirrors the FREE badge on the card's top edge */
+    .formcard__stars{position:absolute;top:-13px;right:16px;display:inline-flex;align-items:center;gap:5px;background:#fff;color:var(--ink);
+      border:1.5px solid var(--accent);font-size:12px;font-weight:900;letter-spacing:.3px;padding:4px 10px;border-radius:999px;line-height:1.2}
+    .formcard__stars .stars{font-size:11.5px;letter-spacing:.5px}
+
+    /* one aligned row for the two pills on the card's top edge */
+    .formcard__pills{position:absolute;top:-13px;left:14px;right:14px;display:flex;justify-content:space-between;align-items:center;gap:8px;pointer-events:none}
+    .formcard__pills .formcard__badge,.formcard__pills .formcard__stars{position:static;margin:0;white-space:nowrap}
+    @media (max-width:420px){
+      .formcard__pills .formcard__badge{font-size:10.5px;padding:4px 9px;letter-spacing:.6px}
+      .formcard__pills .formcard__stars{font-size:11px;padding:3px 8px}
+      .formcard__pills .formcard__stars .stars{font-size:9.5px;letter-spacing:.3px}
+    }
+    .formcard.is-popup .formcard__pills{position:static;justify-content:flex-start;flex-wrap:wrap;padding-right:56px;margin-bottom:10px}
   </style>
 </head>
 <body>
@@ -389,13 +467,15 @@
       <p class="eyebrow">Edinburgh &amp; Lothians homeowners</p>
       <!-- Headline A. Later tests: B "Planning an Extension? Work With the Edinburgh Builder That Does What It Says."
            C "Extend Your Edinburgh Home Without the Builder Horror Stories." -->
-      <h1>Extend Your Edinburgh Home With a Builder Who <span class="hl">Keeps You Informed.</span></h1>
-      <p class="hero__sub">Award-winning extensions and full renovations across Edinburgh and the Lothians. <strong>Honest updates from first call to final day.</strong></p>
+      <!-- Headline matches ad 01A's cost fear, in customers' own words (Martin T.: "no major surprises to the budget";
+           Martin B.: "completed to the agreed budget"). Alt tests: "Your Edinburgh Extension, Built to the Agreed Budget." -->
+      <h1>Extend Your Edinburgh Home <span class="hl">Without the Budget Surprises.</span></h1>
+      <p class="hero__sub"><strong>Book a free site visit</strong> with Scotland's Best Home Extension Company 2026.</p>
 
 
       <!-- Hero review: real Google review screenshot (Martin Batty), in a branded card.
            Hosted in GHL media (1200x684 WebP, transparent background); nothing to upload. -->
-      <figure class="herocard-img">
+      <figure class="herocard-img herocard-img--desk">
         <img src="https://files.leadconnectorhq.com/file/6b2b9cff0d9ed86d4bcdccca/8a8c12e8-5243-49f2-ba33-9d3afe2f2d49.webp" width="1200" height="684" loading="eager" decoding="async"
              alt="5-star Google review from Martin Batty: Sawmill completed a single story extension to our grade A listed cottage. The standard of workmanship was excellent and the work force were very reliable and skilled. The project was completed to the agreed budget. I would recommend using Sawmill for any house extension projects.">
       </figure>
@@ -404,11 +484,12 @@
 
     <div class="hero__side">
       <section id="form" class="formcard" aria-labelledby="form-title">
-        <span class="formcard__badge">Free · No obligation</span>
-        <h2 id="form-title">Book Your Free Consultation</h2>
-        <p class="formcard__line">Tell us about your project. We'll call you to arrange it.</p>
+        <div class="formcard__pills"><span class="formcard__badge">Free · No obligation</span><span class="formcard__stars" aria-label="Rated 5.0 out of 5 on Google"><span class="stars" aria-hidden="true">★★★★★</span> 5.0 Google</span></div>
+        <button type="button" class="formcard__close" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+        <h2 id="form-title">Book Your Free Site Visit</h2>
+        <p class="formcard__line">Tell us about your project. We'll call to book your visit.</p>
         <div class="form-embed">
-          <div class="form-skel" aria-hidden="true"><i></i><b></b><i></i><b></b><b style="width:40%;justify-self:end;height:44px"></b><span>Loading your 30-second form…</span></div>
+          <div class="form-skel" aria-hidden="true"><i></i><b></b><i></i><b></b><b style="width:40%;justify-self:end;height:44px"></b><span>Loading your 30-second form…</span><em class="form-slow" hidden>Slow to load? <a href="tel:+441313702949" data-call>Call 0131 370 2949</a> or <a href="https://api.leadconnectorhq.com/widget/survey/0V4GNz3q2C1NRYHN6HG4" target="_blank" rel="noopener" data-survey-direct>open the form in a new tab</a>.</em></div>
           <!-- GHL MULTI-STEP SURVEY ("Sawmill Multi-Step Survey 22.12.26", ID 0V4GNz3q2C1NRYHN6HG4), same embed as the live page.
                src is set by the script (adds UTM / click-ID params first), then form_embed.js sizes it. -->
           <iframe data-src="https://api.leadconnectorhq.com/widget/survey/0V4GNz3q2C1NRYHN6HG4" style="border:none;width:100%;min-height:460px" scrolling="no"
@@ -419,7 +500,7 @@
             q=new URLSearchParams(location.search),st={};try{st=JSON.parse(sessionStorage.getItem("sawmill_tracking"))||{}}catch(e){}
             var f=document.getElementById("0V4GNz3q2C1NRYHN6HG4"),u=new URL(f.getAttribute("data-src"));
             K.forEach(function(k){var v=q.get(k)||st[k];if(v)u.searchParams.set(k,v)});
-            f.addEventListener("load",function(){setTimeout(function(){f.parentNode.classList.add("is-loaded")},700)});f.setAttribute("src",u.toString());}catch(e){}})();
+            f.setAttribute("src",u.toString());}catch(e){}})();
           </script>
           <noscript><iframe src="https://api.leadconnectorhq.com/widget/survey/0V4GNz3q2C1NRYHN6HG4" style="border:none;width:100%;height:700px" title="survey"></iframe></noscript>
         </div>
@@ -430,6 +511,11 @@
         <li><svg aria-hidden="true"><use href="#i-award"/></svg><span><b>Award winner</b><small>Best Home Extension 2026</small></span></li>
         <li><svg aria-hidden="true"><use href="#i-shield"/></svg><span><b>Trusted Trader</b><small>Edinburgh</small></span></li>
       </ul>
+      <!-- Mobile: review image sits after the form and rating strip -->
+      <figure class="herocard-img herocard-img--mob">
+        <img src="https://files.leadconnectorhq.com/file/6b2b9cff0d9ed86d4bcdccca/8a8c12e8-5243-49f2-ba33-9d3afe2f2d49.webp" width="1200" height="684" loading="lazy" decoding="async"
+             alt="5-star Google review from Martin Batty: Sawmill completed a single story extension to our grade A listed cottage. The standard of workmanship was excellent and the work force were very reliable and skilled. The project was completed to the agreed budget. I would recommend using Sawmill for any house extension projects.">
+      </figure>
     </div>
   </div>
 </header>
@@ -442,8 +528,8 @@
   <section class="proofbar" aria-label="Awards and track record">
     <div class="wrap">
       <div class="proofbar__stats">
-        <div><strong>5.0 ★</strong><span>5-star rated by homeowners on Google</span></div>
         <div><strong>SHIA 2026</strong><span>Scotland's Best Home Extension Company</span></div>
+        <div><strong>5.0 ★</strong><span>5-star rated by homeowners on Google</span></div>
         <div><strong>100+</strong><span>Projects completed</span></div>
         <div><strong>4.8 ★</strong><span>Rated on Edinburgh Trusted Trader</span></div>
       </div>
@@ -538,7 +624,7 @@
       <p class="rating-line"><span class="stars" aria-hidden="true">★★★★★</span> 5-star rated by Edinburgh homeowners on Google</p>
 
       <div class="cta-center">
-        <button type="button" class="btn" data-cta="reviews">Book Your Free Consultation <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <button type="button" class="btn" data-cta="reviews">Book My Free Site Visit <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
         <p class="friction">Free · No obligation</p>
       </div>
     </div>
@@ -567,7 +653,7 @@
     </div>
     <div class="wrap">
       <div class="cta-center">
-        <button type="button" class="btn" data-cta="work">Book Your Free Consultation <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <button type="button" class="btn" data-cta="work">Book My Free Site Visit <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
         <p class="friction">Free · No obligation</p>
       </div>
     </div>
@@ -579,7 +665,7 @@
   <section class="section" aria-labelledby="consult-title">
     <div class="wrap">
       <div class="section-head">
-        <span class="kicker">Your free consultation</span>
+        <span class="kicker">Your free site visit</span>
         <h2 id="consult-title">A Clear, Honest Plan Before You Commit</h2>
       </div>
       <div class="consult">
@@ -597,13 +683,13 @@
           <h3>How it works</h3>
           <ol class="steps">
             <li><span class="n" aria-hidden="true">1</span><div><h4>Fill in the short form</h4><p>Tell us about your home and plans.</p></div></li>
-            <li><span class="n" aria-hidden="true">2</span><div><h4>Have your free consultation</h4><p>Talk through your home, plans and budget.</p></div></li>
+            <li><span class="n" aria-hidden="true">2</span><div><h4>Have your free site visit</h4><p>We come to your home, look at the space and talk through your plans and budget.</p></div></li>
             <li><span class="n" aria-hidden="true">3</span><div><h4>Get a clear, honest plan</h4><p>Scope, timeline and next steps for an accurate quote.</p></div></li>
           </ol>
         </div>
       </div>
       <div class="cta-center">
-        <button type="button" class="btn" data-cta="consult">Book Your Free Consultation <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <button type="button" class="btn" data-cta="consult">Book My Free Site Visit <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
         <p class="friction">Free · No obligation</p>
       </div>
     </div>
@@ -640,7 +726,7 @@
         <li><span class="tile tile--text">AMT</span>Association of Master Tradesmen</li>
       </ul>
       <div class="cta-center">
-        <button type="button" class="btn" data-cta="awards">Book Your Free Consultation <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <button type="button" class="btn" data-cta="awards">Book My Free Site Visit <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
         <p class="friction">Free · No obligation</p>
       </div>
     </div>
@@ -657,7 +743,7 @@
       </div>
       <div class="faq">
         <div class="faq__item"><button class="faq__q" aria-expanded="false" aria-controls="faq-1">What happens after I fill in the form?</button>
-          <div class="faq__a" id="faq-1" hidden><p>One of the team will call you to talk about your project. You may also get a text to confirm your details. Then you can book your free consultation.</p></div></div>
+          <div class="faq__a" id="faq-1" hidden><p>One of the team will call you to talk about your project. You may also get a text to confirm your details. Then we arrange your free site visit at a time that suits you.</p></div></div>
         <div class="faq__item"><button class="faq__q" aria-expanded="false" aria-controls="faq-2">We're not sure whether to extend or move. Can you help?</button>
           <div class="faq__a" id="faq-2" hidden><p>Yes. That is one of the most useful things to talk through on the call. You will get an honest view, even if the answer is that extending isn't right for you.</p></div></div>
         <div class="faq__item"><button class="faq__q" aria-expanded="false" aria-controls="faq-3">We're still planning. Is it too early to get in touch?</button>
@@ -670,7 +756,7 @@
           <div class="faq__a" id="faq-6" hidden><p>Edinburgh, the Lothians, the Borders and Fife.</p></div></div>
       </div>
       <div class="cta-center">
-        <button type="button" class="btn" data-cta="faq">Book Your Free Consultation <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <button type="button" class="btn" data-cta="faq">Book My Free Site Visit <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
         <p class="friction">Free · No obligation</p>
       </div>
     </div>
@@ -684,7 +770,7 @@
     <div class="final__inner">
       <h2 id="final-title">Stay Where You Are. Make It Fit.</h2>
       <p class="lead">Keep the street, the schools and the neighbours, and get the space your family needs, with a team that keeps you informed.</p>
-      <button type="button" class="btn" data-cta="final">Book Your Free Consultation <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      <button type="button" class="btn" data-cta="final">Book My Free Site Visit <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
       <p class="friction">Free · No obligation</p>
       <p class="phone-line">Or call <a href="tel:+441313702949" data-call>0131 370 2949</a></p>
     </div>
@@ -702,24 +788,12 @@
 
 <!-- Sticky mobile CTA: appears once the hero form is scrolled past; opens the popup form -->
 <div class="sticky-cta" aria-hidden="true">
-  <button type="button" class="btn" data-cta="sticky" tabindex="-1">Book Free Consultation</button>
+  <button type="button" class="btn" data-cta="sticky" tabindex="-1">Book Free Site Visit</button>
   <a href="tel:+441313702949" class="sticky-cta__call" data-call tabindex="-1" aria-label="Call 0131 370 2949"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
 </div>
 
 <!-- POPUP FORM: every CTA below the hero opens this. Same GHL form; the iframe is created on first open. -->
-<dialog class="modal" id="formModal" aria-labelledby="modal-title">
-  <div class="modal__inner">
-    <div class="modal__head">
-      <div>
-        <h2 id="modal-title">Book Your Free Consultation</h2>
-        <p class="formcard__line">Tell us about your project. We'll call you to arrange it.</p>
-      </div>
-      <button type="button" class="modal__close" data-close aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
-    </div>
-    <p class="modal__proof"><span><span class="stars" aria-hidden="true">★★★★★</span> 5-star rated on Google</span><span>Award-winning Edinburgh builder</span><span>Free · No obligation</span></p>
-    <div class="modal__form" data-modal-form style="position:relative"><div class="form-skel" aria-hidden="true"><i></i><b></b><i></i><b></b><b style="width:40%;justify-self:end;height:44px"></b><span>Loading your 30-second form…</span></div></div>
-  </div>
-</dialog>
+<div class="popup-backdrop" data-close hidden></div>
 
 <script>
 /* Live helpers kept (UTM capture, form load, FAQ, year) + NEW: popup form, sticky CTA, reviews carousel,
@@ -757,40 +831,48 @@
   if (frame) { if (!frame.getAttribute("src")) frame.setAttribute("src", withTracking(frame.getAttribute("data-src"))); loadEmbedScript(); }
   window.sawmillRedirect = function(p){ location.href = withTracking(p || "thank-you.html"); };
 
-  /* 3. Popup form */
-  var modal = document.getElementById("formModal");
-  var holder = modal && modal.querySelector("[data-modal-form]");
-  var lastTrigger = null;
-  function buildModalForm(){
-    if (!holder || holder.querySelector("iframe")) return;
-    var f = document.createElement("iframe");
-    f.src = withTracking(FORM_URL);
-    f.id = "popup-0V4GNz3q2C1NRYHN6HG4"; f.title = "survey";
-    f.setAttribute("scrolling","auto");
-    f.setAttribute("data-cookie-consent","true"); f.setAttribute("data-cookie-consent-provider","auto");
-    f.setAttribute("style","border:none;width:100%;height:560px;border-radius:8px");
-    f.addEventListener("load", function(){ setTimeout(function(){ holder.classList.add("is-loaded"); }, 700); });
-    holder.appendChild(f); loadEmbedScript();
-  }
-  /* Preload the popup survey once the page is idle (or on first scroll/touch), so it opens instantly. */
+
+  /* Survey readiness: GHL's survey posts messages to the page once it has drawn itself.
+     Only then is the placeholder removed. Clarity gets survey_ready (with load time) or survey_slow. */
   (function(){
-    var done=false; function pre(){ if(done) return; done=true; buildModalForm(); }
-    ["scroll","touchstart","pointerdown"].forEach(function(t){ window.addEventListener(t, pre, { once:true, passive:true }); });
-    window.addEventListener("load", function(){ setTimeout(function(){ ("requestIdleCallback" in window) ? requestIdleCallback(pre) : pre(); }, 2500); });
+    var box = document.querySelector(".form-embed"), t0 = performance.now(), ready = false;
+    if (!box) return;
+    function done(){ if (ready) return; ready = true; box.classList.add("is-loaded");
+      var secs = Math.round((performance.now() - t0) / 1000); ev("survey_ready"); ev("survey_ready_" + (secs <= 3 ? "0-3s" : secs <= 6 ? "4-6s" : secs <= 10 ? "7-10s" : "10s_plus")); }
+    window.addEventListener("message", function(e){
+      if (!/leadconnectorhq\.com|msgsndr\.com/.test(e.origin || "")) return;
+      var d = typeof e.data === "string" ? e.data : JSON.stringify(e.data || "");
+      if (/iframeLoaded|mutationObserver/.test(d)) setTimeout(done, 150);   /* GHL: survey has drawn */
+    });
+    setTimeout(function(){ if (!ready) { var w = box.querySelector(".form-slow"); if (w) w.hidden = false; ev("survey_slow"); } }, 7000);
+    setTimeout(done, 20000); /* never leave the placeholder up forever */
+    var direct = box.querySelector("[data-survey-direct]");
+    if (direct) direct.href = withTracking(direct.href);
   })();
+  /* 3. Popup: lifts the SAME, already-loaded hero survey into a popup (no second survey to load,
+        answers already typed are kept). A spacer holds its place so the page doesn't jump. */
+  var formCard = document.getElementById("form"), backdrop = document.querySelector(".popup-backdrop");
+  var spacer = null, lastTrigger = null, isOpen = false;
+  var modal = { get open(){ return isOpen; } };          /* used by the carousel to pause */
   function openModal(src){
+    if (!formCard || isOpen) return;
     lastTrigger = document.activeElement;
-    buildModalForm();
-    if (modal.showModal) { modal.showModal(); } else { location.hash = "form"; return; }
-    document.body.classList.add("modal-open");
+    spacer = document.createElement("div"); spacer.style.height = formCard.offsetHeight + "px"; spacer.style.marginTop = getComputedStyle(formCard).marginTop;
+    formCard.parentNode.insertBefore(spacer, formCard);
+    formCard.classList.add("is-popup"); formCard.setAttribute("role","dialog"); formCard.setAttribute("aria-modal","true");
+    backdrop.hidden = false; document.body.classList.add("modal-open"); isOpen = true;
+    var c = formCard.querySelector(".formcard__close"); if (c) c.focus({ preventScroll: true });
     ev("popup_open"); ev("popup_open_" + (src || "other"));
   }
-  function closeModal(){ if (modal.open) modal.close(); }
-  if (modal) {
-    modal.addEventListener("close", function(){ document.body.classList.remove("modal-open"); if (lastTrigger && lastTrigger.focus) lastTrigger.focus(); });
-    modal.querySelector("[data-close]").addEventListener("click", closeModal);
-    modal.addEventListener("click", function(e){ if (e.target === modal) closeModal(); }); /* tap outside to close */
+  function closeModal(){
+    if (!isOpen) return;
+    formCard.classList.remove("is-popup"); formCard.removeAttribute("role"); formCard.removeAttribute("aria-modal");
+    if (spacer) { spacer.remove(); spacer = null; }
+    backdrop.hidden = true; document.body.classList.remove("modal-open"); isOpen = false;
+    if (lastTrigger && lastTrigger.focus) lastTrigger.focus({ preventScroll: true });
   }
+  document.querySelectorAll("[data-close]").forEach(function(el){ el.addEventListener("click", closeModal); });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape") closeModal(); });
   document.querySelectorAll("[data-cta]").forEach(function(el){
     el.addEventListener("click", function(e){
       e.preventDefault(); var where = el.getAttribute("data-cta");
