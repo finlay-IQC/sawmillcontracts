@@ -849,7 +849,8 @@
     window.addEventListener("message", function(e){
       if (!/leadconnectorhq\.com|msgsndr\.com/.test(e.origin || "")) return;
       var d = typeof e.data === "string" ? e.data : JSON.stringify(e.data || "");
-      if (/iframeLoaded|mutationObserver/.test(d)) setTimeout(done, 150);   /* GHL: survey has drawn */
+      /* GHL has drawn the survey; only clear the placeholder once GHL has also un-hidden the iframe */
+      if (/iframeLoaded|mutationObserver/.test(d)) setTimeout(function(){ var f = box.querySelector("iframe"); if (!f || f.style.visibility !== "hidden") done(); }, 150);
     });
     /* GHL keeps the iframe hidden until the survey has drawn, then un-hides it: that also counts as ready.
        Watches one attribute on one element and stops as soon as it fires (no loops). */
